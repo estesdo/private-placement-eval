@@ -1,0 +1,21 @@
+# --- Security (secrets never get committed) ---
+.env
+*.key
+credentials.py
+
+# --- Proprietary prompt overrides (kept local, never published) ---
+prompts/*.local.md
+
+# --- Run logs & eval artifacts (may reference sensitive deals) ---
+runs/
+
+# --- Python / uv ---
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- macOS junk ---
+.DS_Store
+.AppleDouble
+.LSOverride

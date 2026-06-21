@@ -1,0 +1,23 @@
+[project]
+name = "private-placement-eval"
+version = "0.1.0"
+description = "Adversarial multi-agent analyst for Private Placement Memorandums (PPMs). Bull/Bear analysts read raw offering PDFs in parallel; a Referee adjudicates into a grounded, scored executive memo. LangGraph + Streamlit + OpenAI."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    # Orchestration
+    "langgraph>=0.2",
+    "langchain-core>=0.3",
+    "langchain-openai>=0.2",
+    "openai>=1.40",
+    # UI
+    "streamlit>=1.40",
+    "pandas>=2.2",
+    # Utils
+    "python-dotenv>=1.2.1",
+]
+
+[tool.uv]
+# This is an application (flat modules: app.py, backend.py, ...), not a library.
+# Tell uv not to try to build/install it as a package.
+package = false
